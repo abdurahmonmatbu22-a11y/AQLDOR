@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: aqldor
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.free
+    dockerCommand: python scripts/run_all.py
+    healthCheckPath: /
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: ACADEMY_DATABASE_URL
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ADMIN_IDS
+        sync: false
+      - key: ACADEMY_BOT_API_KEY
+        sync: false
+      - key: ACADEMY_WEB_PUBLIC_URL
+        sync: false
+      - key: ACADEMY_COOKIE_SECURE
+        value: "true"
+      - key: APP_ENV
+        value: production
+      - key: TZ
+        value: Asia/Tashkent
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"

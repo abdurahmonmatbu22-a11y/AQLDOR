@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online o‘quv platformasi — tuzilma</title>
+<style>
+:root{--bg:#0b1020;--card:#151d33;--line:#2b3656;--text:#edf2ff;--muted:#a8b4d3;--blue:#6ea8fe;--green:#55d6a5;--orange:#ffbf69;--pink:#d59cff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#192a52 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;padding:36px 18px}main{max-width:1120px;margin:auto}.eyebrow{color:var(--green);font-size:13px;letter-spacing:.15em;text-transform:uppercase;font-weight:700}h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:12px 0}h2{font-size:24px;margin:38px 0 16px}.sub{color:var(--muted);max-width:760px;font-size:18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(150deg,#1a2440,#121a2e);border:1px solid var(--line);border-radius:18px;padding:22px}.card h3{margin:10px 0 8px}.card p{color:var(--muted);margin:0}.icon{font-size:26px}.blue{color:var(--blue)}.green{color:var(--green)}.orange{color:var(--orange)}.pink{color:var(--pink)}.flow{display:flex;align-items:stretch;gap:10px;margin:24px 0;flex-wrap:wrap}.node{flex:1;min-width:180px;padding:18px;border-radius:14px;border:1px solid var(--line);background:#121a2e}.node b{display:block;margin-bottom:5px}.node small{color:var(--muted)}.arrow{align-self:center;color:var(--muted);font-size:24px}.layers{display:grid;gap:12px}.layer{padding:20px 22px;border-radius:14px;border:1px solid var(--line);background:var(--card)}.layer b{display:block;margin-bottom:5px}.layer span{color:var(--muted)}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted);font-size:13px}.steps{counter-reset:s;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.step{position:relative;padding:18px 18px 18px 58px;border:1px solid var(--line);border-radius:14px;background:#121a2e}.step:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#082018;font-weight:800}.step b{display:block}.step span{color:var(--muted);font-size:14px}.note{border-left:3px solid var(--orange);padding:14px 18px;background:#211c18;border-radius:0 12px 12px 0;color:#f6dfc2;margin-top:22px}footer{color:var(--muted);font-size:13px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}a{color:var(--blue)}@media(max-width:760px){.grid,.steps{grid-template-columns:1fr}.arrow{transform:rotate(90deg);width:100%;text-align:center}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">1-qadam · tuzilish rejasi · 2026-12-09</div>
+<h1>Online o‘quv platformasi</h1>
+<p class="sub">Telegram kanal, Telegram bot va web sayt birgalikda ishlaydi. Ro‘yxatdan o‘tish faqat botda: bot shaxsiy saytga kirish havolasini yuboradi. Darslar — video, matn va test. Pullik kursga kirish admin to‘lovni tasdiqlagach ochiladi.</p>
+<div class="tags"><span class="tag">Telegram kanal + bot</span><span class="tag">Web sayt</span><span class="tag">Video + matn + test</span><span class="tag">Qo‘lda to‘lov tasdiqlash</span><span class="tag">Barcha yo‘nalishlar</span></div>
+
+<h2>Foydalanuvchi qanday ishlaydi?</h2>
+<div class="flow">
+<div class="node"><b class="blue">1. Telegram kanal</b><small>Bepul dars, kurs e’loni va havola</small></div><div class="arrow">→</div>
+<div class="node"><b class="green">2. Telegram bot</b><small>Ro‘yxatdan o‘tish va shaxsiy kirish havolasi</small></div><div class="arrow">→</div>
+<div class="node"><b class="orange">3. Web sayt</b><small>Dars ko‘rish, test topshirish, to‘lov</small></div>
+</div>
+
+<h2>Uchta asosiy qism</h2>
+<div class="grid">
+<div class="card"><div class="icon blue">📣</div><h3>Kanal</h3><p>Yangi bepul materiallar, kurslar va eslatmalar. Pullik kontent bu yerda ochiq qo‘yilmaydi.</p></div>
+<div class="card"><div class="icon green">🤖</div><h3>Bot</h3><p>Shaxsiy kabinetga kirish, test natijalari, to‘lov holati va bildirishnomalar.</p></div>
+<div class="card"><div class="icon orange">🌐</div><h3>Web sayt</h3><p>Kurslar, darslar, testlar, progress va chek yuborish. Asosiy o‘quv jarayoni shu yerda.</p></div>
+</div>
+
+<h2>Saytga kirish — faqat Telegram orqali</h2>
+<div class="steps">
+<div class="step"><b>Botda ro‘yxatdan o‘tish</b><span>Foydalanuvchi /start yuborib ism va telefonini kiritadi.</span></div>
+<div class="step"><b>Shaxsiy havola</b><span>Bot 10 daqiqa amal qiladigan, bir martalik havola yuboradi.</span></div>
+<div class="step"><b>Xavfsiz session</b><span>Sayt havolani tekshiradi va kabinet session’ini yaratadi.</span></div>
+<div class="step"><b>Qayta kirish</b><span>Botdagi «Saytga kirish» tugmasi yangi havola beradi.</span></div>
+</div>
+<div class="note"><b>Saytda alohida parol va ro‘yxatdan o‘tish formasi bo‘lmaydi.</b> Havola tokeni logga yozilmaydi, boshqa foydalanuvchiga tegishli bo‘lmaydi va ikkinchi marta ishlatilmaydi.</div>
+
+<h2>Texnik qatlamlar</h2>
+<div class="layers">
+<div class="layer"><b class="blue">Interfeys</b><span>Next.js sayt · o‘quvchi kabineti · admin panel · aiogram Telegram bot</span></div>
+<div class="layer"><b class="green">Backend API</b><span>FastAPI · autentifikatsiya · kurs/dars · test engine · to‘lov · bildirishnoma</span></div>
+<div class="layer"><b class="pink">Ma’lumotlar</b><span>PostgreSQL · foydalanuvchilar va rollar · kontent · natijalar · to‘lovlar va audit</span></div>
+<div class="layer"><b class="orange">Infratuzilma</b><span>Docker Compose · video storage · HTTPS · backup · healthcheck va log</span></div>
+</div>
+
+<h2>To‘lov oqimi</h2>
+<div class="steps">
+<div class="step"><b>Kurs tanlanadi</b><span>Narx va to‘lov ko‘rsatmalari chiqadi.</span></div>
+<div class="step"><b>Chek yuboriladi</b><span>Foydalanuvchi skrinshot yoki to‘lov ID’sini qo‘shadi.</span></div>
+<div class="step"><b>Admin tekshiradi</b><span>To‘lov tasdiqlanadi yoki rad etiladi.</span></div>
+<div class="step"><b>Kurs ochiladi</b><span>Tasdiqlangach kirish huquqi beriladi va xabar yuboriladi.</span></div>
+</div>
+<div class="note"><b>Muhim:</b> “To‘lov yubordim” va “kurs ochildi” bir xil narsa emas. Kursga kirish faqat serverda admin tasdig‘idan keyin beriladi.</div>
+
+<h2>Ishlab chiqish tartibi</h2>
+<div class="steps">
+<div class="step"><b>Poydevor</b><span>Alohida loyiha, Docker, baza, API, frontend va bot skeleti.</span></div>
+<div class="step"><b>Kanal va kirish</b><span>Kanal/bot, /start, ro‘yxatdan o‘tish va web login.</span></div>
+<div class="step"><b>Kurs va darslar</b><span>Admin kontent boshqaruvi, video, bepul/pullik dars va progress.</span></div>
+<div class="step"><b>Test tizimi</b><span>Savollar, server taymeri, natija va mavzu bo‘yicha xatolar.</span></div>
+<div class="step"><b>To‘lov</b><span>Chek yuborish, admin tasdiqlash va audit.</span></div>
+<div class="step"><b>Ishga tushirish</b><span>Eslatmalar, statistika, testlar, backup, HTTPS va real foydalanuvchilar.</span></div>
+</div>
+
+<h2>Keyingi qadamda kerak bo‘ladigan ma’lumotlar</h2>
+<div class="tags"><span class="tag">Kanal va platforma nomi</span><span class="tag">Logo va ranglar</span><span class="tag">Birinchi kurs mavzusi</span><span class="tag">Video saqlash joyi</span><span class="tag">To‘lov hisoblari</span><span class="tag">Admin Telegram ID</span><span class="tag">Domen/hosting</span></div>
+<footer>Batafsil ma’lumot: <a href="KANAL_LOYXA.md">KANAL_LOYXA.md</a> · Bu hujjat tuzilish tasdig‘i uchun; kod hali yozilmagan.</footer>
+</main></body></html>
