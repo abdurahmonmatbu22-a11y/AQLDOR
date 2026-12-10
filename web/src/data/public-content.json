@@ -1,0 +1,1237 @@
+{
+  "subjects": [
+    {
+      "slug": "sat",
+      "title": "SAT",
+      "emoji": "🎯",
+      "description": "Math, Vocabulary va Real Test Exam — bitta tizim.",
+      "color": "purple"
+    },
+    {
+      "slug": "math",
+      "title": "Matematika",
+      "emoji": "📐",
+      "description": "Maktab dasturi va SAT matematikasi uchun mustahkam poydevor.",
+      "color": "green"
+    },
+    {
+      "slug": "english",
+      "title": "Ingliz tili",
+      "emoji": "🔤",
+      "description": "Grammatika, so‘z boyligi va tushunarli darslar.",
+      "color": "blue"
+    },
+    {
+      "slug": "russian",
+      "title": "Rus tili",
+      "emoji": "📖",
+      "description": "Asosiy so‘zlar, gap qurish va amaliy mashqlar.",
+      "color": "peach"
+    },
+    {
+      "slug": "tests",
+      "title": "Testlar",
+      "emoji": "📝",
+      "description": "Vaqt boshqaruvi va natijani tahlil qilish.",
+      "color": "lilac"
+    },
+    {
+      "slug": "library",
+      "title": "Kutubxona",
+      "emoji": "📚",
+      "description": "Qo‘llanmalar, to‘plamlar va foydali kitoblar.",
+      "color": "mint"
+    }
+  ],
+  "courses": [
+    {
+      "slug": "sat-math",
+      "title": "SAT Math — to‘liq kurs",
+      "category": "SAT",
+      "level": "Boshlang‘ich → yuqori",
+      "description": "6 ta mavzu: nazariya, formulalar, misollar va 5 talik interaktiv testlar.",
+      "price": 0,
+      "isFree": true,
+      "color": "green",
+      "emoji": "📐",
+      "lessons": [
+        "algebra",
+        "foiz",
+        "chiziqli",
+        "darajalar",
+        "geometriya",
+        "ehtimol"
+      ],
+      "featured": true
+    },
+    {
+      "slug": "sat-vocabulary",
+      "title": "SAT Vocabulary — 1500 so‘z",
+      "category": "SAT",
+      "level": "Barcha darajalar",
+      "description": "Kartochkalar, talaffuz, ma’nolar va vocabulary test.",
+      "price": 0,
+      "isFree": true,
+      "color": "blue",
+      "emoji": "🇬🇧",
+      "lessons": [
+        "vocabulary"
+      ],
+      "featured": true
+    },
+    {
+      "slug": "sat-exam",
+      "title": "Real Test Exam",
+      "category": "SAT",
+      "level": "Imtihon tayyorgarlik",
+      "description": "4 modul, taymer, Desmos va 1600 ballik natija tizimi.",
+      "price": 0,
+      "isFree": true,
+      "color": "purple",
+      "emoji": "📝",
+      "lessons": [
+        "exam"
+      ],
+      "featured": true
+    },
+    {
+      "slug": "math-school",
+      "title": "Matematika — 7–9 sinf",
+      "category": "Matematika",
+      "level": "7–9 sinf",
+      "description": "Maktab dasturi bo‘yicha qadam-baqadam qo‘llanma va mashqlar.",
+      "price": 50000,
+      "isFree": false,
+      "color": "mint",
+      "emoji": "📘",
+      "lessons": [
+        "algebra",
+        "foiz",
+        "geometriya"
+      ],
+      "featured": false
+    },
+    {
+      "slug": "english-basics",
+      "title": "Ingliz tili — ishonchli boshlanish",
+      "category": "Ingliz tili",
+      "level": "Boshlang‘ich",
+      "description": "Asosiy grammatika va kundalik iboralar bilan bepul kirish.",
+      "price": 0,
+      "isFree": true,
+      "color": "peach",
+      "emoji": "🔤",
+      "lessons": [
+        "english-basics"
+      ],
+      "featured": false
+    },
+    {
+      "slug": "russian-basics",
+      "title": "Rus tili — birinchi qadamlar",
+      "category": "Rus tili",
+      "level": "Boshlang‘ich",
+      "description": "Asosiy so‘zlar va oddiy gapalar bo‘yicha amaliy dars.",
+      "price": 0,
+      "isFree": true,
+      "color": "lilac",
+      "emoji": "📖",
+      "lessons": [
+        "russian-basics"
+      ],
+      "featured": false
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "algebra",
+      "courseSlug": "sat-math",
+      "title": "Algebra asoslari",
+      "emoji": "🧮",
+      "theory": "Algebra — ifodalar, tenglamalar va ularni yechish san’ati. O‘zgaruvchi (variable) — qiymati noma’lum son. Tenglamani yechishda tenglikni saqlab, ikkala tomonni bir xil amalga uchraymiz.",
+      "formulas": [
+        "a·(b + c) = a·b + a·c",
+        "(a + b)² = a² + 2ab + b²",
+        "a·aⁿ = aⁿ⁺¹",
+        "x² − y² = (x−y)(x+y)"
+      ],
+      "glossary": [
+        [
+          "variable",
+          "o‘zgaruvchi"
+        ],
+        [
+          "equation",
+          "tenglama"
+        ],
+        [
+          "expression",
+          "ifoda"
+        ],
+        [
+          "simplify",
+          "soddalashtirish"
+        ],
+        [
+          "factor",
+          "ajratish"
+        ],
+        [
+          "coefficient",
+          "koeffitsient"
+        ]
+      ],
+      "sample": "2(x + 3) − x ni soddalashtiring.",
+      "sampleAnswer": "2x + 6 − x = x + 6",
+      "quiz": [
+        {
+          "q": "3x + 6 = 15 bo‘lsa, x = ?",
+          "o": [
+            "2",
+            "3",
+            "5",
+            "9"
+          ],
+          "hint": "Avval ikkala tomondan 6 ni ayiring."
+        },
+        {
+          "q": "2(a − 2) = 10 bo‘lsa, a = ?",
+          "o": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "hint": "Avval ikkala tomonni 2 ga bo‘ling."
+        },
+        {
+          "q": "2(x + 3) − x = ?",
+          "o": [
+            "x + 3",
+            "x + 6",
+            "3x + 6",
+            "x + 9"
+          ],
+          "hint": "2 ni x + 3 ichiga tarqating."
+        },
+        {
+          "q": "x² = 49 bo‘lsa, x = ?",
+          "o": [
+            "7",
+            "−7",
+            "±7",
+            "14"
+          ],
+          "hint": "Ikkala musbat va manfiy ildizni ham tekshiring."
+        },
+        {
+          "q": "y = 3x, x = 4 bo‘lsa, y = ?",
+          "o": [
+            "7",
+            "12",
+            "14",
+            "16"
+          ],
+          "hint": "3 ni 4 ga ko‘paytiring."
+        }
+      ]
+    },
+    {
+      "slug": "foiz",
+      "courseSlug": "sat-math",
+      "title": "Foizlar va nisbat",
+      "emoji": "％",
+      "theory": "Foiz — butun sonning yuzdan necha qismi. Foiz masalarini tez yechish uchun avval 10% ni topish qulay. Nisbat (ratio) — ikki sonning nisbiy ifodasi.",
+      "formulas": [
+        "x% of y = y% of x",
+        "10% = son ÷ 10",
+        "Yangi qiymat = eski × (1 + r/100)",
+        "Foiz = (qism / butun) × 100%"
+      ],
+      "glossary": [
+        [
+          "percent",
+          "foiz"
+        ],
+        [
+          "ratio",
+          "nisbat"
+        ],
+        [
+          "proportion",
+          "proporsiya"
+        ],
+        [
+          "increase",
+          "o‘sish"
+        ],
+        [
+          "decrease",
+          "kamayish"
+        ],
+        [
+          "discount",
+          "chegirma"
+        ]
+      ],
+      "sample": "80 dan 25% kamaysa, necha qoladi?",
+      "sampleAnswer": "25% = 20 → 80 − 20 = 60",
+      "quiz": [
+        {
+          "q": "20 ning 15% = ?",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "hint": "20 ning 10% = 2, 5% = 1."
+        },
+        {
+          "q": "80 dan 25% kamaysa, natija?",
+          "o": [
+            "55",
+            "60",
+            "65",
+            "70"
+          ],
+          "hint": "80 ning chorta qismini ayiring."
+        },
+        {
+          "q": "4 ning 25 foizi = ?",
+          "o": [
+            "1",
+            "2",
+            "4",
+            "10"
+          ],
+          "hint": "25% — bu chortta bir."
+        },
+        {
+          "q": "3:5 nisbatida jami 40 ta bo‘lsa, kattasi nechta?",
+          "o": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "hint": "3 + 5 = 8 bo‘lak, 40 ÷ 8 = 5."
+        },
+        {
+          "q": "50 ga 10% qo‘shilsa, natija?",
+          "o": [
+            "55",
+            "60",
+            "65",
+            "45"
+          ],
+          "hint": "50 ning 10% = 5."
+        }
+      ]
+    },
+    {
+      "slug": "chiziqli",
+      "courseSlug": "sat-math",
+      "title": "Chiziqli tenglamalar",
+      "emoji": "📈",
+      "theory": "Chiziqli tenglama y = mx + b ko‘rinishida bo‘ladi. m — qiyalik, b — y o‘qidagi kesishish nuqtasi. Ikki tenglamadan iborat sistema ikkala shartni bir vaqtda qanoatlantiriladigan qiymatni beradi.",
+      "formulas": [
+        "y = mx + b",
+        "m = (y₂ − y₁)/(x₂ − x₁)",
+        "ax + by = c",
+        "Sistema: almashtirish yoki yo‘qotish usuli"
+      ],
+      "glossary": [
+        [
+          "slope",
+          "qiyalik"
+        ],
+        [
+          "intercept",
+          "kesishish nuqtasi"
+        ],
+        [
+          "linear",
+          "chiziqli"
+        ],
+        [
+          "system",
+          "sistema"
+        ],
+        [
+          "substitute",
+          "almashtirish"
+        ],
+        [
+          "elimination",
+          "yo‘qotish usuli"
+        ]
+      ],
+      "sample": "y = 2x + 1 da x = 3 bo‘lsa, y = ?",
+      "sampleAnswer": "y = 2·3 + 1 = 7",
+      "quiz": [
+        {
+          "q": "y = 2x + 1, x = 3 → y = ?",
+          "o": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "hint": "x o‘rniga 3 ni qo‘ying."
+        },
+        {
+          "q": "2x − y = 4, x = 3 bo‘lsa, y = ?",
+          "o": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "hint": "Avval 2x = 6 ni toping."
+        },
+        {
+          "q": "(0,0) va (2,6) orasidagi qiyalik?",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "hint": "m = (6 − 0)/(2 − 0)."
+        },
+        {
+          "q": "y = 3x − 9 ning x kesishishi?",
+          "o": [
+            "x = 3",
+            "x = −3",
+            "x = 9",
+            "x = 0"
+          ],
+          "hint": "y = 0 qo‘ying."
+        },
+        {
+          "q": "x + y = 10, x − y = 4 → x = ?",
+          "o": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "hint": "Tenglamalarni qo‘shing: 2x = 14."
+        }
+      ]
+    },
+    {
+      "slug": "darajalar",
+      "courseSlug": "sat-math",
+      "title": "Darajalar va kvadrat tenglamalar",
+      "emoji": "√",
+      "theory": "Kvadrat tenglama ax² + bx + c = 0 ko‘rinishida. Diskriminant D = b² − 4ac yechimlar sonini aniqlaydi: D > 0 — ikki, D = 0 — bitta, D < 0 — haqiqiy yechim yo‘q.",
+      "formulas": [
+        "x = (−b ± √(b² − 4ac)) / 2a",
+        "D = b² − 4ac",
+        "(a + b)² = a² + 2ab + b²",
+        "aⁿ · aᵐ = aⁿ⁺ᵐ"
+      ],
+      "glossary": [
+        [
+          "quadratic",
+          "kvadrat"
+        ],
+        [
+          "discriminant",
+          "diskriminant"
+        ],
+        [
+          "root",
+          "ildiz"
+        ],
+        [
+          "exponent",
+          "daraja"
+        ],
+        [
+          "square root",
+          "kvadrat ildiz"
+        ],
+        [
+          "factor",
+          "ajratish"
+        ]
+      ],
+      "sample": "x² + 5x + 6 = 0 tenglamani yeching.",
+      "sampleAnswer": "(x+2)(x+3) = 0 → x = −2 yoki x = −3",
+      "quiz": [
+        {
+          "q": "x² + 5x + 6 = 0 ildizlari?",
+          "o": [
+            "2, 3",
+            "−2, −3",
+            "−1, −6",
+            "1, 6"
+          ],
+          "hint": "6 ga bo‘linadigan va yig‘indisi 5 bo‘lgan sonlarni toping."
+        },
+        {
+          "q": "(x + 3)² = 25 → x = ?",
+          "o": [
+            "2 yoki −8",
+            "2 yoki 8",
+            "−2 yoki 8",
+            "5"
+          ],
+          "hint": "Ikkala tomondan kvadrat ildiz oling."
+        },
+        {
+          "q": "2³ × 2² = ?",
+          "o": [
+            "16",
+            "32",
+            "64",
+            "12"
+          ],
+          "hint": "Darajalarni qo‘shing."
+        },
+        {
+          "q": "x² + 4x + 4 diskriminanti?",
+          "o": [
+            "0",
+            "4",
+            "8",
+            "16"
+          ],
+          "hint": "D = 4² − 4·1·4."
+        },
+        {
+          "q": "√144 = ?",
+          "o": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "hint": "12 · 12 = 144."
+        }
+      ]
+    },
+    {
+      "slug": "geometriya",
+      "courseSlug": "sat-math",
+      "title": "Geometriya",
+      "emoji": "📐",
+      "theory": "SAT geometriyasida uchburchak, to‘rtburchak va doira asosiy mavzular. Uchburchak ichki burchaklari yig‘indisi 180°. To‘g‘ri burchakli uchburchakda Pifagor teoremasi ishlatiladi.",
+      "formulas": [
+        "a² + b² = c²",
+        "A + B + C = 180°",
+        "Doira: A = πr², C = 2πr",
+        "Prizma: V = B·h"
+      ],
+      "glossary": [
+        [
+          "triangle",
+          "uchburchak"
+        ],
+        [
+          "rectangle",
+          "to‘rtburchak"
+        ],
+        [
+          "circle",
+          "doira"
+        ],
+        [
+          "perimeter",
+          "perimetr"
+        ],
+        [
+          "area",
+          "yuza"
+        ],
+        [
+          "hypotenuse",
+          "gipotenuza"
+        ],
+        [
+          "volume",
+          "hajm"
+        ]
+      ],
+      "sample": "To‘g‘ri burchakli uchburchak tomonlari 3 va 4. Gipotenuza?",
+      "sampleAnswer": "√(9 + 16) = √25 = 5",
+      "quiz": [
+        {
+          "q": "Tomonlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi?",
+          "o": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "hint": "Pifagor teoremasidan foydalaning."
+        },
+        {
+          "q": "Uchburchakning ikkita burchagi 50° va 60° bo‘lsa, uchinchisi?",
+          "o": [
+            "60°",
+            "70°",
+            "80°",
+            "90°"
+          ],
+          "hint": "Yig‘indi 180° bo‘lishi kerak."
+        },
+        {
+          "q": "Radiusi 3 bo‘lgan doiraning yuzi?",
+          "o": [
+            "6π",
+            "9π",
+            "12π",
+            "18π"
+          ],
+          "hint": "A = πr²."
+        },
+        {
+          "q": "5 va 12 dan iborat to‘g‘ri burchakli uchburchakning perimetri?",
+          "o": [
+            "17",
+            "25",
+            "30",
+            "34"
+          ],
+          "hint": "Gipotenuza 13, keyin hammasini qo‘shing."
+        },
+        {
+          "q": "Tomlari 8 va 6 bo‘lgan kvadratning yuzi?",
+          "o": [
+            "14",
+            "28",
+            "48",
+            "64"
+          ],
+          "hint": "Kvadrat yuzi = tomon × tomon."
+        }
+      ]
+    },
+    {
+      "slug": "ehtimol",
+      "courseSlug": "sat-math",
+      "title": "Ehtimol va statistika",
+      "emoji": "🎲",
+      "theory": "Ehtimol — hodisa sodir bo‘lish ehtimoli. Eng oddiy holatda ehtimol = qulay natijalar soni / barcha natijalar soni. O‘rtacha qiymat esa barcha sonlarning yig‘indisini sonlar soniga bo‘lish.",
+      "formulas": [
+        "P(A) = qulay / barcha",
+        "O‘rtacha = yig‘indi / sonlar soni",
+        "Mediana — o‘rta qiymat",
+        "Diapazon = eng katta − eng kichik"
+      ],
+      "glossary": [
+        [
+          "probability",
+          "ehtimol"
+        ],
+        [
+          "mean",
+          "o‘rtacha"
+        ],
+        [
+          "median",
+          "mediana"
+        ],
+        [
+          "range",
+          "diapazon"
+        ],
+        [
+          "outcome",
+          "natija"
+        ],
+        [
+          "event",
+          "hodisa"
+        ]
+      ],
+      "sample": "Tiklagichda 1, 2, 3, 4, 5, 6 chiqadi. Juft son chiqish ehtimoli?",
+      "sampleAnswer": "3 ta juft son / 6 ta natija = 1/2",
+      "quiz": [
+        {
+          "q": "Tiklagichda 6 chiqish ehtimoli?",
+          "o": [
+            "1/2",
+            "1/3",
+            "1/6",
+            "1"
+          ],
+          "hint": "Faqat bitta 6 bor."
+        },
+        {
+          "q": "2, 4, 6, 8, 10 o‘rtachasi?",
+          "o": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "hint": "Yig‘indi 30, sonlar 5 ta."
+        },
+        {
+          "q": "3, 7, 9, 12, 20 medianasi?",
+          "o": [
+            "7",
+            "9",
+            "10",
+            "12"
+          ],
+          "hint": "O‘rtadagi uchinchi sonni toping."
+        },
+        {
+          "q": "4, 10, 6, 20 diapazon?",
+          "o": [
+            "10",
+            "16",
+            "20",
+            "24"
+          ],
+          "hint": "Eng katta va eng kichikni ayiring."
+        },
+        {
+          "q": "2 ta tangada ikkalasi gerb bo‘lish ehtimoli?",
+          "o": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "1/8"
+          ],
+          "hint": "Har bir tanga uchun 1/2, natijalarni ko‘paytiring."
+        }
+      ]
+    },
+    {
+      "slug": "english-basics",
+      "courseSlug": "english-basics",
+      "title": "Ingliz tili: birinchi muvaffaqiyat",
+      "emoji": "🔤",
+      "theory": "Ingliz tilida oddiy gaplar quyidagi tartibda quriladi: kim + nima qiladi + qachon/qayer. to be fe’li hozirgi zamonda am, is, are shakllarida keladi.",
+      "formulas": [
+        "I am a student.",
+        "She is happy.",
+        "They are ready.",
+        "Do you like music?"
+      ],
+      "glossary": [
+        [
+          "student",
+          "o‘quvchi"
+        ],
+        [
+          "happy",
+          "baxtli"
+        ],
+        [
+          "ready",
+          "tayyor"
+        ],
+        [
+          "music",
+          "musiqa"
+        ],
+        [
+          "learn",
+          "o‘rganmoq"
+        ]
+      ],
+      "sample": "She ___ a teacher. (to be)",
+      "sampleAnswer": "She is a teacher.",
+      "quiz": [
+        {
+          "q": "I ___ a student.",
+          "o": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "hint": "I bilan ishlatiladigan shakl."
+        },
+        {
+          "q": "They ___ happy.",
+          "o": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "hint": "They ko‘plik son."
+        },
+        {
+          "q": "___ you like music?",
+          "o": [
+            "Is",
+            "Are",
+            "Do",
+            "Does"
+          ],
+          "hint": "Oddiy savolda do yordamchi feli."
+        },
+        {
+          "q": "He ___ to school every day.",
+          "o": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "hint": "Uchinchi shaxs birikma fe’l."
+        },
+        {
+          "q": "Opposite of “difficult”?",
+          "o": [
+            "easy",
+            "hard",
+            "long",
+            "late"
+          ],
+          "hint": "Qarama-qarshi ma’noni tanlang."
+        }
+      ]
+    },
+    {
+      "slug": "russian-basics",
+      "courseSlug": "russian-basics",
+      "title": "Rus tili: salom va tanishing",
+      "emoji": "📖",
+      "theory": "Rus tilida salomlashish uchун «Здравствуйте» yoki yaqin tanish uchun «Привет» ishlatiladi. O‘zingizni tanishtirishda «Меня зовут...» — mening ismim... degani.",
+      "formulas": [
+        "Здравствуйте — salom",
+        "Привет — salom (yaqin)",
+        "Меня зовут... — mening ismim...",
+        "Спасибо — rahmat"
+      ],
+      "glossary": [
+        [
+          "имя",
+          "ism"
+        ],
+        [
+          "ученик",
+          "o‘quvchi"
+        ],
+        [
+          "книга",
+          "kitob"
+        ],
+        [
+          "школа",
+          "maktab"
+        ],
+        [
+          "учитель",
+          "o‘qituvchi"
+        ]
+      ],
+      "sample": "«Меня зовут Ali» gapining ma’nosi?",
+      "sampleAnswer": "Mening ismim Ali.",
+      "quiz": [
+        {
+          "q": "«Здравствуйте» nima degani?",
+          "o": [
+            "Rahmat",
+            "Salom",
+            "Xayr",
+            "Kechirasiz"
+          ],
+          "hint": "Bu salomlashish ifodasi."
+        },
+        {
+          "q": "«Спасибо» nima degani?",
+          "o": [
+            "Rahmat",
+            "Salom",
+            "Xayr",
+            "Ha"
+          ],
+          "hint": "Minnatdorchilik bildiradi."
+        },
+        {
+          "q": "«Книга» qaysi so‘z?",
+          "o": [
+            "Maktab",
+            "Kitob",
+            "O‘qituvchi",
+            "O‘quvchi"
+          ],
+          "hint": "O‘qish uchun ishlatiladi."
+        },
+        {
+          "q": "«Меня зовут...» qanday ma’no?",
+          "o": [
+            "Mening ismim...",
+            "Mening yoshim...",
+            "Men o‘qiyman",
+            "Men ketyapman"
+          ],
+          "hint": "Ismni aytishda ishlatiladi."
+        },
+        {
+          "q": "«Школа» nima?",
+          "o": [
+            "Kaspiy",
+            "Maktab",
+            "Uy",
+            "Do‘kon"
+          ],
+          "hint": "Bolalar o‘qiydigan joy."
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "abandon",
+      "uz": "tark etmoq"
+    },
+    {
+      "en": "meticulous",
+      "uz": "ehtiyotkor, puxta"
+    },
+    {
+      "en": "reluctant",
+      "uz": "istamay, rozi bo‘lmasdan"
+    },
+    {
+      "en": "coherent",
+      "uz": "izchil, mantiqiy"
+    },
+    {
+      "en": "ambiguous",
+      "uz": "noaniq, ikkilik"
+    },
+    {
+      "en": "diligent",
+      "uz": "mehnatkash, tirishqoq"
+    },
+    {
+      "en": "scarce",
+      "uz": "kam, yetishmaydigan"
+    },
+    {
+      "en": "inevitable",
+      "uz": "muqarrar"
+    },
+    {
+      "en": "plausible",
+      "uz": "ishonarli, ehtimolligi bor"
+    },
+    {
+      "en": "subtle",
+      "uz": "nozik, sezilmas"
+    },
+    {
+      "en": "eradicate",
+      "uz": "yo‘q qilmoq"
+    },
+    {
+      "en": "feasible",
+      "uz": "amaliy, bajarish mumkin"
+    },
+    {
+      "en": "hostile",
+      "uz": "dushmanona"
+    },
+    {
+      "en": "enhance",
+      "uz": "yaxshilash, kuchaytirish"
+    },
+    {
+      "en": "deteriorate",
+      "uz": "yomonlashmoq"
+    },
+    {
+      "en": "arbitrary",
+      "uz": "ixtiyoriy, tasodifiy"
+    },
+    {
+      "en": "comprehensive",
+      "uz": "qamrovli, to‘liq"
+    },
+    {
+      "en": "skeptical",
+      "uz": "shubhachi"
+    },
+    {
+      "en": "diminish",
+      "uz": "kamaymoq"
+    },
+    {
+      "en": "conventional",
+      "uz": "an’anaviy"
+    }
+  ],
+  "examModules": [
+    {
+      "id": 1,
+      "title": "1-modul · Reading & Writing",
+      "minutes": 32,
+      "type": "rw"
+    },
+    {
+      "id": 2,
+      "title": "2-modul · Reading & Writing",
+      "minutes": 32,
+      "type": "rw"
+    },
+    {
+      "id": 3,
+      "title": "3-modul · Math",
+      "minutes": 35,
+      "type": "math"
+    },
+    {
+      "id": 4,
+      "title": "4-modul · Math",
+      "minutes": 35,
+      "type": "math"
+    }
+  ],
+  "examQuestions": [
+    {
+      "m": 1,
+      "p": "The committee's decision was met with ___ from the residents, who had long awaited the new park.",
+      "q": "Eng mos so‘z:",
+      "o": [
+        "enthusiasm",
+        "hostility",
+        "indifference",
+        "confusion"
+      ]
+    },
+    {
+      "m": 1,
+      "p": "Although the results were initially ___, further analysis revealed a clear pattern.",
+      "q": "Eng mos so‘z:",
+      "o": [
+        "conclusive",
+        "scattered",
+        "identical",
+        "abundant"
+      ]
+    },
+    {
+      "m": 1,
+      "q": "Qaysi gap grammatik to‘g‘ri?",
+      "o": [
+        "The team are going to the library.",
+        "The team is going to the library.",
+        "The team be going to the library.",
+        "The team are goes to the library."
+      ]
+    },
+    {
+      "m": 1,
+      "p": "The scientist's ___ approach ensured that no detail was overlooked.",
+      "q": "Eng mos so‘z:",
+      "o": [
+        "arbitrary",
+        "meticulous",
+        "hostile",
+        "scarce"
+      ]
+    },
+    {
+      "m": 1,
+      "q": "“Their” so‘zi qaysi holatda to‘g‘ri?",
+      "o": [
+        "Their going home.",
+        "Their books are new.",
+        "Their is a cat.",
+        "Their runs fast."
+      ]
+    },
+    {
+      "m": 2,
+      "p": "Despite the heavy rain, the outdoor concert ___ as planned.",
+      "q": "Eng mos fe’l:",
+      "o": [
+        "went on",
+        "went off",
+        "went up",
+        "went in"
+      ]
+    },
+    {
+      "m": 2,
+      "p": "The new policy aims to ___ the gap between rural and urban schools.",
+      "q": "Eng mos so‘z:",
+      "o": [
+        "widen",
+        "diminish",
+        "abandon",
+        "imitate"
+      ]
+    },
+    {
+      "m": 2,
+      "q": "Qaysi gap mantiqan izchil?",
+      "o": [
+        "He was tired; therefore, he slept early.",
+        "He was tired; however, he ran a marathon.",
+        "He was tired; therefore, he woke up.",
+        "He was tired; however, he slept because he was tired."
+      ]
+    },
+    {
+      "m": 2,
+      "p": "The author's tone in the passage can best be described as ___.",
+      "q": "Eng mos so‘z:",
+      "o": [
+        "hostile",
+        "analytical",
+        "careless",
+        "humorous"
+      ]
+    },
+    {
+      "m": 2,
+      "q": "Vergul qaysi joyda to‘g‘ri?",
+      "o": [
+        "After running, she drank water.",
+        "After, running she drank water.",
+        "Running after, she drank water.",
+        "She after running drank water."
+      ]
+    },
+    {
+      "m": 3,
+      "q": "5x − 10 = 20 bo‘lsa, x = ?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "10"
+      ]
+    },
+    {
+      "m": 3,
+      "q": "25 ning 40% = ?",
+      "o": [
+        "8",
+        "10",
+        "12",
+        "15"
+      ]
+    },
+    {
+      "m": 3,
+      "q": "y = 4x − 1, x = 2 → y = ?",
+      "o": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "m": 3,
+      "q": "x² − 9 = 0 → x = ?",
+      "o": [
+        "3",
+        "−3",
+        "±3",
+        "9"
+      ]
+    },
+    {
+      "m": 3,
+      "q": "Radiusi 3 bo‘lgan doira perimetri (π ≈ 3.14)?",
+      "o": [
+        "9.42",
+        "18.84",
+        "28.26",
+        "6.28"
+      ]
+    },
+    {
+      "m": 4,
+      "q": "3 : 5 nisbatida jami 60 bo‘lsa, kichigi?",
+      "o": [
+        "20",
+        "25",
+        "30",
+        "36"
+      ]
+    },
+    {
+      "m": 4,
+      "q": "2⁴ + 3² = ?",
+      "o": [
+        "17",
+        "25",
+        "24",
+        "26"
+      ]
+    },
+    {
+      "m": 4,
+      "q": "2, 4, 6, 8, 10 o‘rtachasi?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "m": 4,
+      "q": "x² + 6x + 9 = 0 ildizi?",
+      "o": [
+        "3",
+        "−3",
+        "±3",
+        "9"
+      ]
+    },
+    {
+      "m": 4,
+      "q": "Tomlari 6 va 8 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi?",
+      "o": [
+        "9",
+        "10",
+        "12",
+        "14"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "slug": "sat-math-book",
+      "title": "SAT Math — to‘liq kurs",
+      "price": 80000,
+      "desc": "6 mavzu: nazariya, formulalar va testlar",
+      "emoji": "📘",
+      "color": "green"
+    },
+    {
+      "slug": "sat-vocab-book",
+      "title": "SAT Vocabulary — 1500 so‘z",
+      "price": 60000,
+      "desc": "Kartochkalar va tarjimalar bilan",
+      "emoji": "📗",
+      "color": "blue"
+    },
+    {
+      "slug": "math-school-book",
+      "title": "Matematika — 7–9 sinf",
+      "price": 50000,
+      "desc": "Maktab dasturi bo‘yicha to‘liq qo‘llanma",
+      "emoji": "📐",
+      "color": "mint"
+    },
+    {
+      "slug": "tests-book",
+      "title": "Imtihonlar to‘plami",
+      "price": 40000,
+      "desc": "100+ test savoli — javoblari bilan",
+      "emoji": "📝",
+      "color": "peach"
+    }
+  ]
+}

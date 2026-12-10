@@ -13,8 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 def migrate(database_url: str) -> None:
     async_url = database_url.replace("postgresql+asyncpg://", "postgresql://")
     async_url = async_url.replace("postgresql+psycopg://", "postgresql://")
-    # Supabase ba'zan SQLAlchemy uslubidagi `ssl=require` parametrini beradi.
-    async_url = async_url.replace("ssl=require", "sslmode=require")
     with psycopg.connect(async_url, autocommit=True) as connection:
         connection.execute(
             "CREATE TABLE IF NOT EXISTS schema_migrations ("
