@@ -1,11 +1,19 @@
 services:
   - type: web
-    name: ziyona-api
+    name: aqldor
     runtime: docker
-    dockerfilePath: ./Dockerfile.api
-    healthCheckPath: /healthz
+    plan: free
+    dockerfilePath: ./Dockerfile.free
+    dockerCommand: python scripts/run_all.py
+    healthCheckPath: /
     envVars:
+      - key: DATABASE_URL
+        sync: false
       - key: ACADEMY_DATABASE_URL
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ADMIN_IDS
         sync: false
       - key: ACADEMY_BOT_API_KEY
         sync: false
@@ -17,26 +25,5 @@ services:
         value: production
       - key: TZ
         value: Asia/Tashkent
-
-  - type: worker
-    name: ziyona-bot
-    runtime: docker
-    dockerfilePath: ./Dockerfile
-    dockerCommand: sh -c "python scripts/migrate.py && python -m bot.main"
-    envVars:
-      - key: DATABASE_URL
-        sync: false
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false
-      - key: TELEGRAM_ADMIN_IDS
-        sync: false
-      - key: ACADEMY_API_URL
-        sync: false
-      - key: ACADEMY_BOT_API_KEY
-        sync: false
-      - key: ACADEMY_WEB_PUBLIC_URL
-        sync: false
-      - key: APP_ENV
-        value: production
-      - key: TZ
-        value: Asia/Tashkent
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"

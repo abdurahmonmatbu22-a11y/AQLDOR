@@ -1,21 +1,21 @@
-# Aqldor — internetga chiqarish
+# Aqldor — bepul serverga chiqarish
 
-Aqldor uchun tavsiya etilgan tuzilma:
+Eng qulay bepul tuzilma:
 
-- **Vercel:** Next.js web sayt.
-- **Render yoki VPS:** FastAPI API va Telegram bot.
-- **Supabase:** PostgreSQL bazasi.
+- **Render:** bitta Docker xizmatida Next.js sayt, FastAPI API va Telegram bot.
+- **Supabase:** tashqi PostgreSQL bazasi.
+- **UptimeRobot:** Render bepul xizmatini uxlamaslik uchun 5 daqiqada bir marta ping qiladi.
 
-> Muhim: Supabase sayt hostingi emas. U faqat baza/backend xizmati.
-> Render’ning bepul web rejasi vaqtincha uxlab qolishi mumkin; background worker
-> odatda pulli rejada bo‘ladi. Doimiy ishlash uchun arzon VPS + Docker Compose
-> eng barqaror variant.
+> Render bepul web xizmati 15 daqiqa hech qanday trafik bo‘lmasa uxlaydi.
+> UptimeRobot ulangan bo‘lsa, bitta xizmat oyiga 720–744 soat ishlaydi va
+> Render’ning 750 bepul soatlik kvotasiga sig‘adi. Bu 24/7 ishlashni ta’minlaydi,
+> ammo Render bepul rejimi production kafolati bermaydi.
 
 ## 1. Kodni GitHub’ga qo‘yish
 
 1. GitHub’da `aqldor` nomli repository yarating.
-2. `aqldor-deploy.zip` arxivini kompyuteringizda oching.
-3. Ichidagi fayllarni repository’ga yuklang.
+2. `aqldor-deploy.zip` arxivini oching.
+3. Ichidagi barcha fayllarni repository’ga yuklang.
 4. `.env`, parollar, tokenlar va `node_modules` ni yuklamang.
 
 Git bilan:
@@ -29,110 +29,76 @@ git remote add origin https://github.com/USERNAME/aqldor.git
 git push -u origin main
 ```
 
-## 2. API’ni Render’ga joylash
+## 2. Render’da ochish
 
-Render’da yangi **Blueprint** yarating va GitHub repository’ni tanlang.
-`render.yaml` ikkita xizmat yaratadi:
-
-- `aqldor-api` — web service;
-- `aqldor-bot` — background worker.
-
-Quyidagi maxfiy qiymatlarni Render’da `sync: false` maydonlariga kiriting:
-
-### API
+1. Render’da **New → Blueprint** ni tanlang.
+2. GitHub repository’ni tanlang.
+3. `render.yaml` avtomatik o‘qiladi va bitta `aqldor` xizmati yaratiladi.
+4. Quyidagi maxfiy qiymatlarni kiriting:
 
 ```env
-ACADEMY_DATABASE_URL=<Supabase session pooler URL>
+DATABASE_URL=<Supabase PostgreSQL URL>
+ACADEMY_DATABASE_URL=<Supabase PostgreSQL URL bilan aynan bir xil>
+TELEGRAM_BOT_TOKEN=<Telegram bot tokeni>
+TELEGRAM_ADMIN_IDS=1328550453
 ACADEMY_BOT_API_KEY=<uzun tasodifiy sir>
-ACADEMY_WEB_PUBLIC_URL=<Vercel domeni yoki custom domain>
-ACADEMY_COOKIE_SECURE=true
-APP_ENV=production
+ACADEMY_WEB_PUBLIC_URL=https://SIZNING-SERVIS.onrender.com
 ```
 
-### Bot
+`DATABASE_URL` va `ACADEMY_DATABASE_URL` bir xil Supabase URL bo‘lishi mumkin.
+Bot va sayt migratsiyalari avtomatik qo‘llanadi. Toza shablon: `.env.aqldor.example`.
 
-```env
-DATABASE_URL=<Aqldor PostgreSQL URL>
-TELEGRAM_BOT_TOKEN=<yangi Telegram bot tokeni>
-TELEGRAM_ADMIN_IDS=<admin Telegram IDlari>
-ACADEMY_API_URL=https://aqldor-api.onrender.com
-ACADEMY_BOT_API_KEY=<API bilan aynan bir xil sir>
-ACADEMY_WEB_PUBLIC_URL=<Vercel domeni yoki custom domain>
-APP_ENV=production
-```
+Agar token yoki parol chatga tushgan bo‘lsa, uni darhol yangilang:
+Telegram tokenini BotFather’da `/revoke` qiling, Supabase parolini reset qiling
+va yangi `ACADEMY_BOT_API_KEY` yarating.
 
-`ACADEMY_BOT_API_KEY` API va botda bir xil bo‘lishi shart.
+`ACADEMY_BOT_API_KEY` ni xavfsiz saqlang. U API va bot orasidagi ichki
+ulanishni himoya qiladi.
 
-API deploy bo‘lgach tekshiring:
+## 3. Birinchi tekshiruv
+
+Render deploy tugagach oching:
 
 ```text
-https://aqldor-api.onrender.com/healthz
+https://SIZNING-SERVIS.onrender.com/
 ```
 
-Natija:
+API tekshiruvi:
 
-```json
-{"status":"ok","service":"ziyoacademy"}
+```text
+https://SIZNING-SERVIS.onrender.com/api/platform
 ```
 
-## 3. Web’ni Vercel’ga joylash
+Agar `ACADEMY_WEB_PUBLIC_URL` noto‘g‘ri bo‘lsa, Render’da uni yangilab
+**Manual Deploy → Deploy latest commit** qiling.
 
-1. Vercel’da **Add New → Project**.
-2. GitHub repository’ni tanlang.
-3. **Root Directory:** `web`.
-4. Framework: **Next.js**.
-5. Environment Variables:
+## 4. Uxlamaslik uchun ping
 
-```env
-API_INTERNAL_URL=https://aqldor-api.onrender.com
-```
+1. [UptimeRobot](https://uptimerobot.com/) da bepul akkaunt oching.
+2. **Add New Monitor → HTTP(s)** ni tanlang.
+3. URL: `https://SIZNING-SERVIS.onrender.com/`
+4. Interval: **5 minutes**.
+5. Monitor’ni saqlang.
 
-6. **Deploy** ni bosing.
+Endi Render xizmati har 5 daqiqada trafik oladi va uxlamaydi.
 
-Vercel bergan domenni API va botdagi `ACADEMY_WEB_PUBLIC_URL` ga qo‘ying va
-qayta deploy qiling.
-
-## 4. Telegram botni tekshirish
+## 5. Telegram botni tekshirish
 
 - `/start` — ro‘yxatdan o‘tish.
-- `/akademiya` — Aqldor saytiga kirish.
-- Ro‘yxatdan o‘tgan foydalanuvchi 10 daqiqalik, bir martalik havola oladi.
-- Saytda alohida parol yoki ro‘yxatdan o‘tish formasi bo‘lmaydi.
-
-## 5. Custom domain
-
-1. Domainni Vercel’ga ulang.
-2. DNS’da Vercel ko‘rsatgan yozuvlarni qo‘ying.
-3. API va botda `ACADEMY_WEB_PUBLIC_URL` ni yangi HTTPS domenga almashtiring.
-4. `ACADEMY_COOKIE_SECURE=true` bo‘lsin.
-5. Qayta deploy qiling.
-
-Namuna:
-
-```env
-ACADEMY_WEB_PUBLIC_URL=https://academy.example.uz
-ACADEMY_COOKIE_SECURE=true
-```
+- `/akademiya` — saytga shaxsiy havola olish.
+- Bot nomi **Aqldor**, username hozircha `@ziyona_bot`.
 
 ## 6. Xavfsizlik
 
 - `.env` hech qachon GitHub’ga yuklanmasin.
-- Telegram bot tokeni avval chatga tashlanganligi uchun BotFather’da yangilang.
-- Supabase parolini faqat hosting muhit o‘zgaruvchilarida saqlang.
-- `anon` va `authenticated` Supabase kalitlarini web’da ishlatmang; Aqldor
-  backend o‘z PostgreSQL ulanishi orqali ishlaydi.
+- Telegram bot tokenini BotFather’da yangilang.
+- Supabase parolini faqat Render muhit o‘zgaruvchilarida saqlang.
 - Productionda HTTPS majburiy.
+- Render bepul rejimi fayllarni doimiy saqlamaydi; barcha muhim ma’lumot
+  Supabase’da saqlanadi.
 
-## Muqobil: bitta VPS
+## Muqobil: kuchliroq server
 
-Agar barcha xizmatlarni bitta joyda boshqarish kerak bo‘lsa:
-
-1. Ubuntu VPS oling.
-2. Docker va Docker Compose o‘rnating.
-3. Kodni serverga yuklang.
-4. `.env` ni production qiymatlari bilan yarating.
-5. `docker compose up --build -d` ni ishga tushiring.
-6. Nginx orqali HTTPS va domain ulang.
-
-Bu variant API, bot va web’ni bir xil serverda uslab turadi va Supabase’ni
-tashqi PostgreSQL sifatida ishlatadi.
+Aqi 24/7 kafolati va ko‘proq resurs kerak bo‘lsa, `render-pro.yaml` yoki
+`docker-compose.yml`dan foydalanish mumkin. `render-pro.yaml` API va botni
+alohida xizmat qiladi, ammo worker pulli bo‘ladi.
