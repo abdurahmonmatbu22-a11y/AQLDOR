@@ -1,1 +1,0 @@
-"""Aqldor FastAPI backend."""
